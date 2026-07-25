@@ -1,0 +1,21 @@
+From: "SecureBank Support" <notify@secure-bank-alerts.info>
+To: "Valued Customer" <victim@example.com>
+Reply-To: recovery-team@mailinator-clone.info
+Subject: URGENT: Verify your account within 24 hours or it will be suspended
+Date: Mon, 20 Jul 2026 03:42:11 +0000
+Content-Type: text/html; charset="UTF-8"
+
+<html>
+<body>
+<p>Dear Customer,</p>
+<p>We detected unusual activity on your account. For your security, you
+must verify your identity <b>immediately</b> or your account will be
+<b>suspended within 24 hours</b>.</p>
+<p>Click below to verify now:</p>
+<p><a href="http://185.212.44.19/sb/login">https://securebank.com/login</a></p>
+<p>You will need to confirm your password and the One-Time-Password (OTP)
+sent to your registered mobile number.</p>
+<p>Failure to verify will result in permanent account closure.</p>
+<p>SecureBank Security Team</p>
+</body>
+</html>

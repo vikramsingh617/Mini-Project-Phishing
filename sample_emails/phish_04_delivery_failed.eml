@@ -1,0 +1,19 @@
+From: "Express Delivery" <no-reply@express-track-delivery.co>
+To: "Customer" <victim@example.com>
+Reply-To: support@express-track-delivery.co
+Subject: We could not deliver your parcel - re-schedule now
+Date: Wed, 23 Jul 2026 14:20:31 +0000
+Content-Type: text/html; charset="UTF-8"
+
+<html>
+<body>
+<p>Dear Customer,</p>
+<p>Our courier attempted to deliver your parcel today but nobody was
+available. A small redelivery fee of $1.99 is required to reschedule.</p>
+<p>Pay now and confirm your address to avoid your parcel being returned
+to sender within 48 hours:</p>
+<p><a href="http://track-parcel-pay.top/redeliver">https://express-track-delivery.com/redeliver</a></p>
+<p>Please have your card details ready to complete the payment.</p>
+<p>Express Delivery Support</p>
+</body>
+</html>

@@ -1,0 +1,19 @@
+From: "ShopEase Orders" <orders@shopease-example.com>
+To: "Rahul Sharma" <rahul.sharma@example.com>
+Reply-To: orders@shopease-example.com
+Subject: Your ShopEase order #48213 has shipped
+Date: Wed, 22 Jul 2026 10:14:02 +0530
+Content-Type: text/html; charset="UTF-8"
+
+<html>
+<body>
+<p>Hi Rahul,</p>
+<p>Good news! Your order <b>#48213</b> (Wireless Mouse, USB-C Cable) has
+shipped and is on its way.</p>
+<p>Track your package here:
+<a href="https://shopease-example.com/track/48213">https://shopease-example.com/track/48213</a></p>
+<p>Expected delivery: 26 Jul 2026</p>
+<p>Thanks for shopping with us,<br/>
+The ShopEase Team</p>
+</body>
+</html>
